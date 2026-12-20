@@ -1,12 +1,12 @@
 ---
 title: "Applying and Interpreting Machine Learning"
 subtitle: "MSc Social Data Science · Corvinus University of Budapest · Fall semester"
-image: /images/learning_curves.png   # remove the # once you add a photo
+image: /images/learning_curves.png
 ---
 
 This course introduces fundamental machine learning (ML) methods and their use in social systems. Students will learn core supervised and unsupervised methods, model evaluation and interpretation, and applications to social-policy and managerial problems. The course goes beyond treating machine learning purely as a prediction problem by examining social contexts in which accurate predictions alone are not sufficient to reach good decisions. The first half develops the foundations of supervised learning and examines their implications for social decision-making. The second half introduces unsupervised learning, neural networks, and LLM-assisted coding, together with applications to recommender-system design, intervention targeting, and theory development in behavioral science.
 
-![Learning curves of two different recommender systems.](/images/learning_curves){width=100% fig-align="center"}
+![Learning curves of two different recommender systems.](/images/learning_curves.png){width=100% fig-align="center"}
 
 ## Topics
 

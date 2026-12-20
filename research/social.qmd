@@ -1,6 +1,6 @@
 ---
 title: "Social influence and dynamics"
-image: /images/net.png   # remove the # once you add a photo
+image: /images/net.png
 ---
 
 How much social influence do people need before they adopt a new behavior, and what does this mean for interventions? Many useful innovations fail to spread even when they are widely supported. Contagion models explain this through individual adoption thresholds, but these thresholds are rarely measured. In [recent work](https://www.nature.com/articles/s41562-026-02417-4), we measured them with choice experiments. Data-driven simulations then showed that seeding strategies accounting for the estimated thresholds are more effective than those based on network structure alone. This work has since informed the design of [field studies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6943599) promoting agroforestry adoption in rural West Africa.

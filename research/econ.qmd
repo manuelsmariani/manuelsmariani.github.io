@@ -1,6 +1,6 @@
 ---
 title: "Economic complexity"
-image: /images/blocks2.png   # remove the # once you add a photo
+image: /images/blocks2.png
 ---
 
 Can the structure of economic activities predict how countries and firms grow? Economic activities are interdependent: what a country or firm can produce next depends on the capabilities it already has. We develop network-based indicators that capture these interdependencies and use them to forecast diversification and growth. Our recent work brings these indicators from countries to firms, focusing on their exports and growth.
@@ -10,7 +10,7 @@ Can the structure of economic activities predict how countries and firms grow? E
 ## Selected work
 
 - M. Mula, V. De Stefano, M. S. Mariani, A. Zaccaria (2026). From macro to micro: Economic complexity indicators for firm growth. Working paper [pre-print](https://arxiv.org/abs/2507.21754).
-- L. Costantini, F. Laio, M. S. Mariani, L. Ridolfi, C. Sciarra (2026). Forecasting national CO2 emissions worldwide. Scientific Reports, 14: 22438  [link](https://www.nature.com/articles/s41598-024-73060-0).
+- L. Costantini, F. Laio, M. S. Mariani, L. Ridolfi, C. Sciarra (2024). Forecasting national CO2 emissions worldwide. Scientific Reports, 14: 22438  [link](https://www.nature.com/articles/s41598-024-73060-0).
 - D. Laudati, M. S. Mariani, A. Zaccaria, L. Pietronero (2023). The different structure of economic ecosystems at the scales of companies and countries, Journal of Physics: Complexity 4, 025011 [link](https://iopscience.iop.org/article/10.1088/2632-072X/accb35).
 - M. S. Mariani, Z.-M. Ren, J. Bascompte, C. J. Tessone (2019). Nestedness in complex networks: observation, emergence, and implications, Physics Reports 813: 1–90 [link](https://www.sciencedirect.com/science/article/pii/S037015731930119X).
 

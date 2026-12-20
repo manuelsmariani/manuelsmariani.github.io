@@ -1,17 +1,16 @@
 ---
 title: "Human-algorithm interactions"
-image: /images/net_llm.png  # remove the # once you add a photo
+image: /images/net_llm.png
 ---
 
 How do people respond to algorithms, and how do their responses aggregate into collective behavior? We focus on two settings: digital platforms, where recommendations and rankings guide what people choose, and social networks in which AI agents act alongside people. In [recent work](https://www.nature.com/articles/s44260-026-00101-2), we showed that such agents can amplify social contagion. This work aims to inform the design of recommender systems and AI agents, including in digital retail.
 
-![Social network composed of both human subjects and AI agents [from Feng et al., 2026].](/images/net_llm){width=40% fig-align="center"}
+![Social network composed of both human subjects and AI agents [from Feng et al., 2026].](/images/net_llm.png){width=40% fig-align="center"}
 
 ## Selected work
 
 - M. Poiaganova, R. Algesheimer, M. S. Mariani (2026). Two sides of a digital aisle: Designing product discovery systems for consumer and platform value. Working paper.
-- M. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier
-effect of artificial agents in social contagion. npj Complexity, in press. [pre-print](https://arxiv.org/abs/2502.21037).
+- M. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity [link](https://www.nature.com/articles/s44260-026-00101-2).
 - M. Wang, R. Algesheimer, D. Liang, M. S. Mariani (2025). How the mutual feedback between
 ranking algorithms and individual choices affects digital platforms’ performance. Working paper [pre-print](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5557261).
-- S. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257271.
+- S. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257--271

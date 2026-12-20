@@ -15,10 +15,10 @@ I co-lead two Swiss National Science Foundation projects and teach courses on [m
 
 ## News
 
-**May 2026**: Our paper on thresholds for change was selected for the cover of *Nature Human Behaviour*. [Volume](https://www.nature.com/nathumbehav/volumes/10/issues/5) and [invited Research Briefing](https://www.nature.com/articles/s41562-026-02418-3).
-
 ::: {layout="[12,88]" layout-valign="center"}
 ![](images/cover.png){fig-alt="Nature Human Behaviour cover"}
+
+**May 2026**: Our paper on thresholds for change was selected for the cover of *Nature Human Behaviour*. [Volume](https://www.nature.com/nathumbehav/volumes/10/issues/5) and [invited Research Briefing](https://www.nature.com/articles/s41562-026-02418-3).
 :::
 
 **Mar 2026**: New paper in *Nature Human Behaviour*: "Integrating behavioral experimental findings into dynamical models to inform social change interventions." [Paper](https://www.nature.com/articles/s41562-026-02417-4) · [Press release](https://www.eurekalert.org/news-releases/1120041)
