@@ -34,5 +34,20 @@
   },
   "research/media.qmd": {
     "media.html": "c8741c44"
+  },
+  "teaching/other.qmd": {
+    "other.html": "4026bc7c"
+  },
+  "teaching/social_impact.qmd": {
+    "social_impact.html": "8f2e34cf"
+  },
+  "research/social_influence_and_dynamics.qmd": {
+    "social_influence_and_dynamics.html": "9cdb1e54"
+  },
+  "research/human_algorithm_interactions.qmd": {
+    "human_algorithm_interactions.html": "959decce"
+  },
+  "research/economic_complexity.qmd": {
+    "economic_complexity.html": "0b9667f9"
   }
 }

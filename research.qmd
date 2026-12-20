@@ -3,13 +3,14 @@ title: "Research"
 page-layout: full
 listing:
   contents:
-    - research/social.qmd
-    - research/algo.qmd
-    - research/econ.qmd
+    - research/social_influence_and_dynamics.qmd
+    - research/human_algorithm_interactions.qmd
+    - research/economic_complexity.qmd
   sort: false
   type: grid
   grid-columns: 3
-  fields: [image, title, description]
+  fields: [image, title]
+  image-height: 220px
 ---
 
 The core question behind my research is how interdependence affects collective outcomes as well as the success of managerial and policy interventions. People influence one another's choices; algorithms learn from those choices and influence them in turn; and what firms and countries can produce next depends on what they already produce. These three forms of interdependence define the three themes below.

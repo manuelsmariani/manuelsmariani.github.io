@@ -1,5 +1,6 @@
 ---
 title: "Other courses"
+description: "Courses from advanced programming to social dynamics, agent-based modeling, and network analytics."
 image: /images/seed.png
 ---
 

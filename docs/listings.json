@@ -2,17 +2,17 @@
   {
     "listing": "/research.html",
     "items": [
-      "/research/social.html",
-      "/research/algo.html",
-      "/research/econ.html"
+      "/research/social_influence_and_dynamics.html",
+      "/research/human_algorithm_interactions.html",
+      "/research/economic_complexity.html"
     ]
   },
   {
     "listing": "/teaching.html",
     "items": [
       "/teaching/aiml.html",
-      "/teaching/disi.html",
-      "/teaching/prev.html"
+      "/teaching/social_impact.html",
+      "/teaching/other.html"
     ]
   }
 ]

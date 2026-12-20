@@ -1,6 +1,7 @@
 ---
 title: "Designing Interventions for Social Impact"
 subtitle: "University of Zurich · Spring semester"
+description: "This course examines how to design interventions that enable the large-scale adoption of innovations with positive societal benefits."
 image: /images/car.jpg
 ---
 

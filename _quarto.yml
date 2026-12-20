@@ -13,11 +13,11 @@ website:
           - text: Overview
             href: research.qmd
           - text: Social influence and dynamics
-            href: research/social.qmd
+            href: research/social_influence_and_dynamics.qmd
           - text: Human-algorithm interactions
-            href: research/algo.qmd
+            href: research/human_algorithm_interactions.qmd
           - text: Economic complexity
-            href: research/econ.qmd
+            href: research/economic_complexity.qmd
           - text: "---"
           - text: In the media
             href: research/media.qmd
@@ -30,9 +30,9 @@ website:
           - text: Applying and Interpreting Machine Learning (AIML)
             href: teaching/aiml.qmd
           - text: Designing interventions for social impact
-            href: teaching/disi.qmd
+            href: teaching/social_impact.qmd
           - text: Other courses
-            href: teaching/prev.qmd
+            href: teaching/other.qmd
       - text: CV
         href: cv.qmd
 
