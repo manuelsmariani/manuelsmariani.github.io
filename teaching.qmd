@@ -1,0 +1,15 @@
+---
+title: "Teaching"
+page-layout: full
+listing:
+  contents:
+    - teaching/aiml.qmd
+    - teaching/disi.qmd
+    - teaching/prev.qmd
+  sort: false
+  type: grid
+  grid-columns: 3
+  fields: [image, title, description]
+---
+
+My teaching centers on **data science and network science for decision-making**. [Machine learning](teaching/aiml.qmd) and business analytics provide the starting point: predicting individual behavior to guide who to target and how to act. Network science and agent-based modeling address what happens next, when interventions trigger feedback loops that individual-level predictions do not capture. Students learn to connect these perspectives to design better interventions, from launching new products to [designing programs for social impact](teaching/disi.qmd). I teach at the bachelor, master, and PhD levels.

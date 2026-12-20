@@ -1,0 +1,14 @@
+{
+  "listingMap": {
+    "teaching.qmd": [
+      "teaching/aiml.qmd",
+      "teaching/disi.qmd",
+      "teaching/prev.qmd"
+    ],
+    "research.qmd": [
+      "research/social.qmd",
+      "research/algo.qmd",
+      "research/econ.qmd"
+    ]
+  }
+}

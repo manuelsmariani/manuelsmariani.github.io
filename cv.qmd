@@ -1,0 +1,9 @@
+---
+title: "CV"
+---
+
+[<i class="bi bi-download"></i> Download PDF](Mariani-CV.pdf){.btn .btn-outline-primary .btn-sm}
+
+*Last updated: December 2026*
+
+<iframe src="Mariani-CV.pdf#view=FitH" width="100%" height="1000px" style="border: none;"></iframe>

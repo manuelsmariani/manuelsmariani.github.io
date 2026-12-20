@@ -1,0 +1,38 @@
+{
+  "research.qmd": {
+    "research.html": "b59c35a7"
+  },
+  "index.qmd": {
+    "index.html": "1da7e307"
+  },
+  "research/social.qmd": {
+    "social.html": "46d65383"
+  },
+  "teaching.qmd": {
+    "teaching.html": "6475b592"
+  },
+  "research/algo.qmd": {
+    "algo.html": "5f84a241"
+  },
+  "research/econ.qmd": {
+    "econ.html": "bd23c7de"
+  },
+  "publications.qmd": {
+    "publications.html": "9d261f20"
+  },
+  "teaching/aiml.qmd": {
+    "aiml.html": "25c250f5"
+  },
+  "teaching/disi.qmd": {
+    "disi.html": "fc8e046a"
+  },
+  "teaching/prev.qmd": {
+    "prev.html": "61a31e37"
+  },
+  "cv.qmd": {
+    "cv.html": "cf6a9c5d"
+  },
+  "research/media.qmd": {
+    "media.html": "c8741c44"
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "listing": "/research.html",
+    "items": [
+      "/research/social.html",
+      "/research/algo.html",
+      "/research/econ.html"
+    ]
+  },
+  {
+    "listing": "/teaching.html",
+    "items": [
+      "/teaching/aiml.html",
+      "/teaching/disi.html",
+      "/teaching/prev.html"
+    ]
+  }
+]

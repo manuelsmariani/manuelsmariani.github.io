@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Manuel Sebastian Mariani"
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        menu:
+          - text: Overview
+            href: research.qmd
+          - text: Social influence and dynamics
+            href: research/social.qmd
+          - text: Human-algorithm interactions
+            href: research/algo.qmd
+          - text: Economic complexity
+            href: research/econ.qmd
+          - text: "---"
+          - text: In the media
+            href: research/media.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Teaching
+        menu:
+          - text: Overview
+            href: teaching.qmd
+          - text: Applying and Interpreting Machine Learning (AIML)
+            href: teaching/aiml.qmd
+          - text: Designing interventions for social impact
+            href: teaching/disi.qmd
+          - text: Other courses
+            href: teaching/prev.qmd
+      - text: CV
+        href: cv.qmd
+
+format:
+  html:
+    theme: [flatly, custom.scss]
+    toc: false
+    link-external-newwindow: true

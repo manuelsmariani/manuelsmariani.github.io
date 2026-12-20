@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$link-color: #1f5f8b;
+
+/*-- scss:rules --*/
+main a {
+  text-decoration: none;
+}
+main a:hover {
+  text-decoration: underline;
+}
+.quarto-grid-item img,
+.quarto-grid-item .thumbnail-image {
+  object-fit: contain !important;
+  background: #fff;
+}
