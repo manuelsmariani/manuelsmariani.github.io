@@ -39,5 +39,6 @@ website:
 format:
   html:
     theme: [flatly, custom.scss]
+    fontsize: 1.15em
     toc: false
     link-external-newwindow: true

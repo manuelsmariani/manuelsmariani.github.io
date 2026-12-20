@@ -7,29 +7,29 @@
     "text": "Download PDF\nLast updated: December 2026"
   },
   {
-    "objectID": "teaching/disi.html",
-    "href": "teaching/disi.html",
+    "objectID": "teaching/social_impact.html",
+    "href": "teaching/social_impact.html",
     "title": "Designing Interventions for Social Impact",
     "section": "",
     "text": "Solving today’s most urgent global challenges often requires not only effective technological or behavioral solutions, but also ensuring their widespread adoption and lasting societal impact. This course examines how to design interventions that enable the large-scale adoption of innovations that deliver positive societal benefits.\nStudents will be guided through the three main steps involved in the design and implementation of interventions for social impact: (1) mapping the social and behavioral context of the target population; (2) selecting context-appropriate interventions by means of behavioral and social network models; (3) implementing the selected interventions in real-world settings, including ethical considerations.\nStudents will gain hands-on experience by designing surveys, implementing simulations of behavioral change, and analyzing data from real-world field experiments. Drawing on insights from marketing, behavioral economics, network science, and complexity theory, this interdisciplinary course provides students with the tools to design and evaluate impactful social impact strategies."
   },
   {
-    "objectID": "teaching/disi.html#topics",
-    "href": "teaching/disi.html#topics",
+    "objectID": "teaching/social_impact.html#topics",
+    "href": "teaching/social_impact.html#topics",
     "title": "Designing Interventions for Social Impact",
     "section": "Topics",
     "text": "Topics\nMeasuring impact\n\nThe support–adoption gap: why widely supported innovations fail to spread\nTop-down vs. bottom-up interventions\nMeasuring an intervention’s impact: lab and field experiments, non-experimental studies, simulation-based scenario analysis\nShort- vs. long-term impact: the Theory of Change framework\n\nInterdependent behavior and social networks\n\nInterventions assuming independent behavior, and when that assumption fails\nSocial influence mechanisms: externalities, informational and normative influence\nSocial network analysis: ties, clustering, small worlds, strong vs. weak ties\nMapping the relevant social network in the field: name generators, rosters, observed ties\n\nDesigning interventions\n\nHow new behaviors spread: simple vs. complex contagion, and the empirical puzzles that motivate it.\nSeeding interventions: critical mass, and selecting seeds by individual traits, network position, or representative sampling.\nNetwork alteration interventions: acting on actors, ties, and contexts.\nEthics: the Belmont Report, equitable research partnerships, IRB approval, and pre-registration."
   },
   {
-    "objectID": "teaching/disi.html#assignments",
-    "href": "teaching/disi.html#assignments",
+    "objectID": "teaching/social_impact.html#assignments",
+    "href": "teaching/social_impact.html#assignments",
     "title": "Designing Interventions for Social Impact",
     "section": "Assignments",
     "text": "Assignments\nStudents work toward designing their own intervention:\n\nIdentify the core elements of a research article on interventions for social impact.\nDesign a strategy to map interdependence mechanisms, social networks, and central individuals in a field context.\nStudy and present a published seeding intervention in detail.\nPlan a new seeding intervention that follows up on that study, including a pre-registration and a draft IRB proposal."
   },
   {
-    "objectID": "teaching/disi.html#selected-readings",
-    "href": "teaching/disi.html#selected-readings",
+    "objectID": "teaching/social_impact.html#selected-readings",
+    "href": "teaching/social_impact.html#selected-readings",
     "title": "Designing Interventions for Social Impact",
     "section": "Selected readings",
     "text": "Selected readings\nBooks\n\nBicchieri, C. (2017). Norms in the Wild: How to Diagnose, Measure, and Change Social Norms. Oxford University Press.\nCentola, D. (2018). How Behavior Spreads: The Science of Complex Contagions. Princeton University Press.\nCentola, D. (2021). Change: How to Make Big Things Happen. Little, Brown Spark.\n\nPapers\n\nAiroldi, E. M., Christakis, N. A. (2024). Induction of social contagion for diverse outcomes in structured experiments in isolated villages. Science, 384(6695), eadi5147. Link\nConstantino, S. M., Sparkman, G., Kraft-Todd, G. T., Bicchieri, C., Centola, D., Shell-Duncan, B., Vogt, S., Weber, E. U. (2022). Scaling up change: A critical review and practical guide to harnessing social norms for climate action. Psychological Science in the Public Interest, 23(2), 50–97. Link\nMuller, E., Peres, R. (2019). The effect of social networks structure on innovation performance: A review and directions for research. International Journal of Research in Marketing, 36(1), 3–19. Link\nPaluck, E. L., Shepherd, H., Aronow, P. M. (2016). Changing climates of conflict: A social network experiment in 56 schools. Proceedings of the National Academy of Sciences, 113(3), 566–571. Link\nTănase, R., Algesheimer, R., Mariani, M. S. (2026). Integrating behavioral experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873–883. Link\nValente, T. W. (2012). Network interventions. Science, 337(6090), 49–53. Link"
@@ -49,53 +49,53 @@
     "text": "The core question behind my research is how interdependence affects collective outcomes as well as the success of managerial and policy interventions. People influence one another’s choices; algorithms learn from those choices and influence them in turn; and what firms and countries can produce next depends on what they already produce. These three forms of interdependence define the three themes below.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSocial influence and dynamics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHuman-algorithm interactions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEconomic complexity\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "research/social.html",
-    "href": "research/social.html",
-    "title": "Social influence and dynamics",
-    "section": "",
-    "text": "How much social influence do people need before they adopt a new behavior, and what does this mean for interventions? Many useful innovations fail to spread even when they are widely supported. Contagion models explain this through individual adoption thresholds, but these thresholds are rarely measured. In recent work, we measured them with choice experiments. Data-driven simulations then showed that seeding strategies accounting for the estimated thresholds are more effective than those based on network structure alone. This work has since informed the design of field studies promoting agroforestry adoption in rural West Africa."
-  },
-  {
-    "objectID": "research/social.html#selected-work",
-    "href": "research/social.html#selected-work",
-    "title": "Social influence and dynamics",
-    "section": "Selected work",
-    "text": "Selected work\n\nLazzaro, L., et al. (2026). Identifying Central Individuals without Social Network Information. Available at SSRN.\nMariani, M. S., Tănase, R. (2026). Measuring thresholds for individual change can improve social change interventions. Nature Human Behaviour, 10, 839–840 [link] [pdf].\nTănase, R., Algesheimer, R., & Mariani, M. S. (2026). Integrating behavioural experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873-883 link.\nLazzaro, L., Mariani, M. S., Algesheimer, R., & Tanase, R. (2025). What shifts threshold distributions in social contagion? Available at arxiv.\nMariani, M. S., Battiston, F., Horvát, E. Á., Livan, G., Musciotto, F., & Wang, D. (2024). Collective dynamics behind success. Nature Communications, 15(1), 10701 link."
-  },
-  {
-    "objectID": "research/econ.html",
-    "href": "research/econ.html",
-    "title": "Economic complexity",
-    "section": "",
-    "text": "Can the structure of economic activities predict how countries and firms grow? Economic activities are interdependent: what a country or firm can produce next depends on the capabilities it already has. We develop network-based indicators that capture these interdependencies and use them to forecast diversification and growth. Our recent work brings these indicators from countries to firms, focusing on their exports and growth."
-  },
-  {
-    "objectID": "research/econ.html#selected-work",
-    "href": "research/econ.html#selected-work",
-    "title": "Economic complexity",
-    "section": "Selected work",
-    "text": "Selected work\n\nM. Mula, V. De Stefano, M. S. Mariani, A. Zaccaria (2026). From macro to micro: Economic complexity indicators for firm growth. Working paper pre-print.\nL. Costantini, F. Laio, M. S. Mariani, L. Ridolfi, C. Sciarra (2026). Forecasting national CO2 emissions worldwide. Scientific Reports, 14: 22438 link.\nD. Laudati, M. S. Mariani, A. Zaccaria, L. Pietronero (2023). The different structure of economic ecosystems at the scales of companies and countries, Journal of Physics: Complexity 4, 025011 link.\nM. S. Mariani, Z.-M. Ren, J. Bascompte, C. J. Tessone (2019). Nestedness in complex networks: observation, emergence, and implications, Physics Reports 813: 1–90 link."
-  },
-  {
-    "objectID": "research/algo.html",
-    "href": "research/algo.html",
-    "title": "Human-algorithm interactions",
-    "section": "",
-    "text": "How do people respond to algorithms, and how do their responses aggregate into collective behavior? We focus on two settings: digital platforms, where recommendations and rankings guide what people choose, and social networks in which AI agents act alongside people. In recent work, we showed that such agents can amplify social contagion. This work aims to inform the design of recommender systems and AI agents, including in digital retail."
-  },
-  {
-    "objectID": "research/algo.html#selected-work",
-    "href": "research/algo.html#selected-work",
-    "title": "Human-algorithm interactions",
-    "section": "Selected work",
-    "text": "Selected work\n\nM. Poiaganova, R. Algesheimer, M. S. Mariani (2026). Two sides of a digital aisle: Designing product discovery systems for consumer and platform value. Working paper.\nM. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity, in press. pre-print.\nM. Wang, R. Algesheimer, D. Liang, M. S. Mariani (2025). How the mutual feedback between ranking algorithms and individual choices affects digital platforms’ performance. Working paper pre-print.\nS. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257271."
-  },
-  {
     "objectID": "research/media.html",
     "href": "research/media.html",
     "title": "In the media",
     "section": "",
     "text": "Thresholds for social change (Nature Human Behaviour, 2026; selected for the journal cover): Deutschlandfunk, MDR, podcast Methodisch inkorrekt!, AAAS EurekAlert! (2026)\nForecasting national CO₂ emissions (Scientific Reports, 2024): cited in an in-depth article in the Neue Zürcher Zeitung (2025)\nCollective dynamics behind success (Nature Communications, 2024): AAAS EurekAlert! (2025)\nInterview as project leader in the University of Zurich’s Research Priority Program Social Networks (Networks and Organizations), in URPP Social Networks 2013–2024: Findings and Future Perspectives (2024)\nPredicting information superspreaders (National Science Review, 2024): AAAS EurekAlert! (2024)\nThe fragility of opinion formation (Communications Physics, 2021): Swiss national news agency Keystone-SDA, published by Swissinfo and Blick (2021)"
+  },
+  {
+    "objectID": "research/social_influence_and_dynamics.html",
+    "href": "research/social_influence_and_dynamics.html",
+    "title": "Social influence and dynamics",
+    "section": "",
+    "text": "How much social influence do people need before they adopt a new behavior, and what does this mean for interventions? Many useful innovations fail to spread even when they are widely supported. Contagion models explain this through individual adoption thresholds, but these thresholds are rarely measured. In recent work, we measured them with choice experiments. Data-driven simulations then showed that seeding strategies accounting for the estimated thresholds are more effective than those based on network structure alone. This work has since informed the design of field studies promoting agroforestry adoption in rural West Africa."
+  },
+  {
+    "objectID": "research/social_influence_and_dynamics.html#selected-work",
+    "href": "research/social_influence_and_dynamics.html#selected-work",
+    "title": "Social influence and dynamics",
+    "section": "Selected work",
+    "text": "Selected work\n\nLazzaro, L., et al. (2026). Identifying Central Individuals without Social Network Information. Available at SSRN.\nMariani, M. S., Tănase, R. (2026). Measuring thresholds for individual change can improve social change interventions. Nature Human Behaviour, 10, 839–840 [link] [pdf].\nTănase, R., Algesheimer, R., & Mariani, M. S. (2026). Integrating behavioural experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873-883 link.\nLazzaro, L., Mariani, M. S., Algesheimer, R., & Tanase, R. (2025). What shifts threshold distributions in social contagion? Available at arxiv.\nMariani, M. S., Battiston, F., Horvát, E. Á., Livan, G., Musciotto, F., & Wang, D. (2024). Collective dynamics behind success. Nature Communications, 15(1), 10701 link."
+  },
+  {
+    "objectID": "research/human_algorithm_interactions.html",
+    "href": "research/human_algorithm_interactions.html",
+    "title": "Human-algorithm interactions",
+    "section": "",
+    "text": "How do people respond to algorithms, and how do their responses aggregate into collective behavior? We focus on two settings: digital platforms, where recommendations and rankings guide what people choose, and social networks in which AI agents act alongside people. In recent work, we showed that such agents can amplify social contagion. This work aims to inform the design of recommender systems and AI agents, including in digital retail."
+  },
+  {
+    "objectID": "research/human_algorithm_interactions.html#selected-work",
+    "href": "research/human_algorithm_interactions.html#selected-work",
+    "title": "Human-algorithm interactions",
+    "section": "Selected work",
+    "text": "Selected work\n\nM. Poiaganova, R. Algesheimer, M. S. Mariani (2026). Two sides of a digital aisle: Designing product discovery systems for consumer and platform value. Working paper.\nM. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity link.\nM. Wang, R. Algesheimer, D. Liang, M. S. Mariani (2025). How the mutual feedback between ranking algorithms and individual choices affects digital platforms’ performance. Working paper pre-print.\nS. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257–271"
+  },
+  {
+    "objectID": "research/economic_complexity.html",
+    "href": "research/economic_complexity.html",
+    "title": "Economic complexity",
+    "section": "",
+    "text": "Can the structure of economic activities predict how countries and firms grow? Economic activities are interdependent: what a country or firm can produce next depends on the capabilities it already has. We develop network-based indicators that capture these interdependencies and use them to forecast diversification and growth. Our recent work brings these indicators from countries to firms, focusing on their exports and growth."
+  },
+  {
+    "objectID": "research/economic_complexity.html#selected-work",
+    "href": "research/economic_complexity.html#selected-work",
+    "title": "Economic complexity",
+    "section": "Selected work",
+    "text": "Selected work\n\nM. Mula, V. De Stefano, M. S. Mariani, A. Zaccaria (2026). From macro to micro: Economic complexity indicators for firm growth. Working paper pre-print.\nL. Costantini, F. Laio, M. S. Mariani, L. Ridolfi, C. Sciarra (2024). Forecasting national CO2 emissions worldwide. Scientific Reports, 14: 22438 link.\nD. Laudati, M. S. Mariani, A. Zaccaria, L. Pietronero (2023). The different structure of economic ecosystems at the scales of companies and countries, Journal of Physics: Complexity 4, 025011 link.\nM. S. Mariani, Z.-M. Ren, J. Bascompte, C. J. Tessone (2019). Nestedness in complex networks: observation, emergence, and implications, Physics Reports 813: 1–90 link."
   },
   {
     "objectID": "teaching.html",
@@ -140,87 +140,10 @@
     "text": "Selected readings\nBooks\n\nJames, G., Witten, D., Hastie, T., Tibshirani, R., Taylor, J. (2023). An Introduction to Statistical Learning with Applications in Python. Springer. Free online\nHastie, T., Tibshirani, R., Friedman, J. (2009). The Elements of Statistical Learning (2nd ed.). Springer. Free online\nAbu-Mostafa, Y. S., Magdon-Ismail, M., Lin, H.-T. (2012). Learning from Data. AMLBook. Link\nAggarwal, C. C. (2016). Recommender Systems: The Textbook. Springer.\n\nPapers\n\nAiken, E., Bellue, S., Karlan, D., Udry, C., Blumenstock, J. E. (2022). Machine learning and phone data can improve targeting of humanitarian aid. Nature, 603(7903), 864–870. Link\nObermeyer, Z., Powers, B., Vogeli, C., Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. Science, 366(6464), 447–453. Link\nAscarza, E., Iyengar, R., Schleicher, M. (2016). The perils of proactive churn prevention using plan recommendations: Evidence from a field experiment. Journal of Marketing Research, 53(1), 46–60. Link\nAlmaatouq, A., Griffiths, T. L., Suchow, J. W., Whiting, M. E., Evans, J., Watts, D. J. (2024). Beyond playing 20 questions with nature: Integrative experiment design in the social and behavioral sciences. Behavioral and Brain Sciences, 47. Link"
   },
   {
-    "objectID": "teaching/prev.html",
-    "href": "teaching/prev.html",
-    "title": "Other courses",
-    "section": "",
-    "text": "Bachelor level\nTaught at the Corvinus University of Budapest:\n\nAdvanced Programming (2027).\n\n\n\nMaster level\nTaught at the University of Zurich:\n\nSocial Dynamics: Understanding how new products and behaviors spread in society (2023–2025). How social influence and network structure affect the diffusion of new products and behaviors.\nMachine Learning: A non-technical introduction with applications to marketing. (2022–2025) Core machine learning algorithms and their implementation in R.\nAgent-based modelling for informatics, business and economics. (2018–2021) Building and analyzing simulations of interacting agents to study markets, organizations, and collective behavior.\nNetwork analytics for informatics, business and economics. (2018) Methods for measuring and analyzing social, economic, and information networks."
-  },
-  {
     "objectID": "teaching/other.html",
     "href": "teaching/other.html",
     "title": "Other courses",
     "section": "",
     "text": "Bachelor level\nTaught at the Corvinus University of Budapest:\n\nAdvanced Programming (2027).\n\n\n\nMaster level\nTaught at the University of Zurich:\n\nSocial Dynamics: Understanding how new products and behaviors spread in society (2023–2025). How social influence and network structure affect the diffusion of new products and behaviors.\nMachine Learning: A non-technical introduction with applications to marketing. (2022–2025) Core machine learning algorithms and their implementation in R.\nAgent-based modelling for informatics, business and economics. (2018–2021) Building and analyzing simulations of interacting agents to study markets, organizations, and collective behavior.\nNetwork analytics for informatics, business and economics. (2018) Methods for measuring and analyzing social, economic, and information networks."
-  },
-  {
-    "objectID": "teaching/social_impact.html",
-    "href": "teaching/social_impact.html",
-    "title": "Designing Interventions for Social Impact",
-    "section": "",
-    "text": "Solving today’s most urgent global challenges often requires not only effective technological or behavioral solutions, but also ensuring their widespread adoption and lasting societal impact. This course examines how to design interventions that enable the large-scale adoption of innovations that deliver positive societal benefits.\nStudents will be guided through the three main steps involved in the design and implementation of interventions for social impact: (1) mapping the social and behavioral context of the target population; (2) selecting context-appropriate interventions by means of behavioral and social network models; (3) implementing the selected interventions in real-world settings, including ethical considerations.\nStudents will gain hands-on experience by designing surveys, implementing simulations of behavioral change, and analyzing data from real-world field experiments. Drawing on insights from marketing, behavioral economics, network science, and complexity theory, this interdisciplinary course provides students with the tools to design and evaluate impactful social impact strategies."
-  },
-  {
-    "objectID": "teaching/social_impact.html#topics",
-    "href": "teaching/social_impact.html#topics",
-    "title": "Designing Interventions for Social Impact",
-    "section": "Topics",
-    "text": "Topics\nMeasuring impact\n\nThe support–adoption gap: why widely supported innovations fail to spread\nTop-down vs. bottom-up interventions\nMeasuring an intervention’s impact: lab and field experiments, non-experimental studies, simulation-based scenario analysis\nShort- vs. long-term impact: the Theory of Change framework\n\nInterdependent behavior and social networks\n\nInterventions assuming independent behavior, and when that assumption fails\nSocial influence mechanisms: externalities, informational and normative influence\nSocial network analysis: ties, clustering, small worlds, strong vs. weak ties\nMapping the relevant social network in the field: name generators, rosters, observed ties\n\nDesigning interventions\n\nHow new behaviors spread: simple vs. complex contagion, and the empirical puzzles that motivate it.\nSeeding interventions: critical mass, and selecting seeds by individual traits, network position, or representative sampling.\nNetwork alteration interventions: acting on actors, ties, and contexts.\nEthics: the Belmont Report, equitable research partnerships, IRB approval, and pre-registration."
-  },
-  {
-    "objectID": "teaching/social_impact.html#assignments",
-    "href": "teaching/social_impact.html#assignments",
-    "title": "Designing Interventions for Social Impact",
-    "section": "Assignments",
-    "text": "Assignments\nStudents work toward designing their own intervention:\n\nIdentify the core elements of a research article on interventions for social impact.\nDesign a strategy to map interdependence mechanisms, social networks, and central individuals in a field context.\nStudy and present a published seeding intervention in detail.\nPlan a new seeding intervention that follows up on that study, including a pre-registration and a draft IRB proposal."
-  },
-  {
-    "objectID": "teaching/social_impact.html#selected-readings",
-    "href": "teaching/social_impact.html#selected-readings",
-    "title": "Designing Interventions for Social Impact",
-    "section": "Selected readings",
-    "text": "Selected readings\nBooks\n\nBicchieri, C. (2017). Norms in the Wild: How to Diagnose, Measure, and Change Social Norms. Oxford University Press.\nCentola, D. (2018). How Behavior Spreads: The Science of Complex Contagions. Princeton University Press.\nCentola, D. (2021). Change: How to Make Big Things Happen. Little, Brown Spark.\n\nPapers\n\nAiroldi, E. M., Christakis, N. A. (2024). Induction of social contagion for diverse outcomes in structured experiments in isolated villages. Science, 384(6695), eadi5147. Link\nConstantino, S. M., Sparkman, G., Kraft-Todd, G. T., Bicchieri, C., Centola, D., Shell-Duncan, B., Vogt, S., Weber, E. U. (2022). Scaling up change: A critical review and practical guide to harnessing social norms for climate action. Psychological Science in the Public Interest, 23(2), 50–97. Link\nMuller, E., Peres, R. (2019). The effect of social networks structure on innovation performance: A review and directions for research. International Journal of Research in Marketing, 36(1), 3–19. Link\nPaluck, E. L., Shepherd, H., Aronow, P. M. (2016). Changing climates of conflict: A social network experiment in 56 schools. Proceedings of the National Academy of Sciences, 113(3), 566–571. Link\nTănase, R., Algesheimer, R., Mariani, M. S. (2026). Integrating behavioral experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873–883. Link\nValente, T. W. (2012). Network interventions. Science, 337(6090), 49–53. Link"
-  },
-  {
-    "objectID": "research/social_influence_and_dynamics.html",
-    "href": "research/social_influence_and_dynamics.html",
-    "title": "Social influence and dynamics",
-    "section": "",
-    "text": "How much social influence do people need before they adopt a new behavior, and what does this mean for interventions? Many useful innovations fail to spread even when they are widely supported. Contagion models explain this through individual adoption thresholds, but these thresholds are rarely measured. In recent work, we measured them with choice experiments. Data-driven simulations then showed that seeding strategies accounting for the estimated thresholds are more effective than those based on network structure alone. This work has since informed the design of field studies promoting agroforestry adoption in rural West Africa."
-  },
-  {
-    "objectID": "research/social_influence_and_dynamics.html#selected-work",
-    "href": "research/social_influence_and_dynamics.html#selected-work",
-    "title": "Social influence and dynamics",
-    "section": "Selected work",
-    "text": "Selected work\n\nLazzaro, L., et al. (2026). Identifying Central Individuals without Social Network Information. Available at SSRN.\nMariani, M. S., Tănase, R. (2026). Measuring thresholds for individual change can improve social change interventions. Nature Human Behaviour, 10, 839–840 [link] [pdf].\nTănase, R., Algesheimer, R., & Mariani, M. S. (2026). Integrating behavioural experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873-883 link.\nLazzaro, L., Mariani, M. S., Algesheimer, R., & Tanase, R. (2025). What shifts threshold distributions in social contagion? Available at arxiv.\nMariani, M. S., Battiston, F., Horvát, E. Á., Livan, G., Musciotto, F., & Wang, D. (2024). Collective dynamics behind success. Nature Communications, 15(1), 10701 link."
-  },
-  {
-    "objectID": "research/human_algorithm_interactions.html",
-    "href": "research/human_algorithm_interactions.html",
-    "title": "Human-algorithm interactions",
-    "section": "",
-    "text": "How do people respond to algorithms, and how do their responses aggregate into collective behavior? We focus on two settings: digital platforms, where recommendations and rankings guide what people choose, and social networks in which AI agents act alongside people. In recent work, we showed that such agents can amplify social contagion. This work aims to inform the design of recommender systems and AI agents, including in digital retail."
-  },
-  {
-    "objectID": "research/human_algorithm_interactions.html#selected-work",
-    "href": "research/human_algorithm_interactions.html#selected-work",
-    "title": "Human-algorithm interactions",
-    "section": "Selected work",
-    "text": "Selected work\n\nM. Poiaganova, R. Algesheimer, M. S. Mariani (2026). Two sides of a digital aisle: Designing product discovery systems for consumer and platform value. Working paper.\nM. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity link.\nM. Wang, R. Algesheimer, D. Liang, M. S. Mariani (2025). How the mutual feedback between ranking algorithms and individual choices affects digital platforms’ performance. Working paper pre-print.\nS. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257–271"
-  },
-  {
-    "objectID": "research/economic_complexity.html",
-    "href": "research/economic_complexity.html",
-    "title": "Economic complexity",
-    "section": "",
-    "text": "Can the structure of economic activities predict how countries and firms grow? Economic activities are interdependent: what a country or firm can produce next depends on the capabilities it already has. We develop network-based indicators that capture these interdependencies and use them to forecast diversification and growth. Our recent work brings these indicators from countries to firms, focusing on their exports and growth."
-  },
-  {
-    "objectID": "research/economic_complexity.html#selected-work",
-    "href": "research/economic_complexity.html#selected-work",
-    "title": "Economic complexity",
-    "section": "Selected work",
-    "text": "Selected work\n\nM. Mula, V. De Stefano, M. S. Mariani, A. Zaccaria (2026). From macro to micro: Economic complexity indicators for firm growth. Working paper pre-print.\nL. Costantini, F. Laio, M. S. Mariani, L. Ridolfi, C. Sciarra (2024). Forecasting national CO2 emissions worldwide. Scientific Reports, 14: 22438 link.\nD. Laudati, M. S. Mariani, A. Zaccaria, L. Pietronero (2023). The different structure of economic ecosystems at the scales of companies and countries, Journal of Physics: Complexity 4, 025011 link.\nM. S. Mariani, Z.-M. Ren, J. Bascompte, C. J. Tessone (2019). Nestedness in complex networks: observation, emergence, and implications, Physics Reports 813: 1–90 link."
   }
 ]

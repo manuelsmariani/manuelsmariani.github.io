@@ -2,15 +2,10 @@
   "listingMap": {
     "teaching.qmd": [
       "teaching/aiml.qmd",
-      "teaching/disi.qmd",
-      "teaching/prev.qmd",
       "teaching/social_impact.qmd",
       "teaching/other.qmd"
     ],
     "research.qmd": [
-      "research/social.qmd",
-      "research/algo.qmd",
-      "research/econ.qmd",
       "research/social_influence_and_dynamics.qmd",
       "research/human_algorithm_interactions.qmd",
       "research/economic_complexity.qmd"

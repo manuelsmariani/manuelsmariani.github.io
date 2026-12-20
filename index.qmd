@@ -2,7 +2,7 @@ I'm an Associate Professor at Corvinus University of Budapest (Department of Net
 
 I'm a computational social scientist studying **collective behavior**: how people influence one another's choices, and why this interdependence makes managerial and policy interventions succeed or fail. I study two sources of influence -- social and algorithmic influence -- and the collective dynamics they produce. I measure how individuals respond to these influences with experiments and machine learning, and use these responses to model network dynamics and design interventions. Applications include [agroforestry adoption in rural West Africa](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6943599), platform ranking algorithms, and AI-driven targeting for retailers. My research shows that effective interventions depend on [both how people respond and where they sit in the network](https://www.nature.com/articles/s41562-026-02417-4), and that [artificial agents can alter social contagion](https://www.nature.com/articles/s44260-026-00101-2).
 
-I co-lead two Swiss National Science Foundation projects and teach courses on [machine learning for social data science](teaching/aiml.qmd) and [interventions for social impact](teaching/disi.qmd).
+I co-lead two Swiss National Science Foundation projects and teach courses on [machine learning for social data science](teaching/aiml.qmd) and [interventions for social impact](teaching/social_impact.qmd).
 
 
 [<i class="bi bi-download"></i> CV](Mariani-CV.pdf){.btn .btn-outline-primary .btn-sm}
