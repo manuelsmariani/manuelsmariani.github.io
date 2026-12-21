@@ -1,6 +1,6 @@
 I'm an Associate Professor at Corvinus University of Budapest (Department of Network Science, Institute of Data Analytics and Information Systems) and Visiting Senior Researcher at the University of Zurich (Department of Business Administration).
 
-I'm a computational social scientist studying **collective behavior**: how people influence one another's choices, and why this interdependence makes managerial and policy interventions succeed or fail. I study two sources of influence -- social and algorithmic influence -- and the collective dynamics they produce. I measure how individuals respond to these influences with experiments and machine learning, and use these responses to model network dynamics and design interventions. Applications include [agroforestry adoption in rural West Africa](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6943599), platform ranking algorithms, and AI-driven targeting for retailers. My research shows that interventions for social impact can be more effective when they account for [both how people respond and where they sit in the network](https://www.nature.com/articles/s41562-026-02417-4), and that [artificial agents can alter social contagion](https://www.nature.com/articles/s44260-026-00101-2).
+I'm a computational social scientist studying **collective behavior**: how people influence one another's choices, and why this interdependence makes managerial and policy interventions succeed or fail. I study two sources of influence -- social and algorithmic influence -- and the collective dynamics they produce. I measure how individuals respond to these influences with experiments and machine learning, and use these responses to model network dynamics and design interventions. Applications include [agroforestry adoption in rural West Africa](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6943599), ranking algorithms for digital platforms, and AI-driven personalization in retailing. My research shows that interventions for social impact can be more effective when they account for [both how people respond and where they sit in the network](https://www.nature.com/articles/s41562-026-02417-4), and that [artificial agents can alter social contagion](https://www.nature.com/articles/s44260-026-00101-2).
 
 I co-lead two Swiss National Science Foundation projects and teach courses on [machine learning for social data science](teaching/aiml.qmd) and [interventions for social impact](teaching/social_impact.qmd).
 
@@ -14,6 +14,8 @@ I co-lead two Swiss National Science Foundation projects and teach courses on [m
 ---
 
 ## News
+
+**Nov 2026**: New paper in *npj Complexity*: "The amplifier effect of artificial agents in social contagion." [Paper](https://www.nature.com/articles/s44260-026-00101-2)
 
 ::: {layout="[12,88]" layout-valign="center"}
 ![](images/cover.png){fig-alt="Nature Human Behaviour cover"}
