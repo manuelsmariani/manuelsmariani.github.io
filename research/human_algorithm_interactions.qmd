@@ -10,7 +10,7 @@ How do people respond to algorithms, and how do their responses aggregate into c
 ## Selected work
 
 - M. Poiaganova, R. Algesheimer, M. S. Mariani (2026). Two sides of a digital aisle: Designing product discovery systems for consumer and platform value. Working paper.
-- M. Feng, E. Hitz, R. Tanase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity [link](https://www.nature.com/articles/s44260-026-00101-2).
+- M. Feng, E. Hitz, R. Tănase, L. Lazzaro, R. Algesheimer, M. S. Mariani (2026). The amplifier effect of artificial agents in social contagion. npj Complexity [link](https://www.nature.com/articles/s44260-026-00101-2).
 - M. Wang, R. Algesheimer, D. Liang, M. S. Mariani (2025). How the mutual feedback between
 ranking algorithms and individual choices affects digital platforms’ performance. Working paper [pre-print](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5557261).
 - S. Zhang, M. Medo, L. Lü, M. S. Mariani (2019), The long-term impact of ranking algorithms in growing networks, Information Sciences 488, 257--271

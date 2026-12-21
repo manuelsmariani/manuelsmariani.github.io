@@ -14,7 +14,7 @@ How much social influence do people need before they adopt a new behavior, and w
 - Lazzaro, L., et al. (2026). Identifying Central Individuals without Social Network Information. Available at [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6943599).
 - Mariani, M. S., Tănase, R. (2026).  Measuring thresholds for individual change can improve social change interventions. Nature Human Behaviour, 10, 839–840 [[link](https://www.nature.com/articles/s41562-026-02418-3)] [[pdf](research_files/papers/briefing.pdf)].
 - Tănase, R., Algesheimer, R., & Mariani, M. S. (2026). Integrating behavioural experimental findings into dynamical models to inform social change interventions. Nature Human Behaviour, 10(5), 873-883 [link](https://www.nature.com/articles/s41562-026-02417-4).
-- Lazzaro, L., Mariani, M. S., Algesheimer, R., & Tanase, R. (2025). What shifts threshold distributions in social contagion? Available at [arxiv](https://arxiv.org/abs/2510.04785).
+- Lazzaro, L., Mariani, M. S., Algesheimer, R., & Tănase, R. (2025). What shifts threshold distributions in social contagion? Available at [arxiv](https://arxiv.org/abs/2510.04785).
 - Mariani, M. S., Battiston, F., Horvát, E. Á., Livan, G., Musciotto, F., & Wang, D. (2024). Collective dynamics behind success. Nature Communications, 15(1), 10701 [link](https://www.nature.com/articles/s41467-024-54612-4).
 
 

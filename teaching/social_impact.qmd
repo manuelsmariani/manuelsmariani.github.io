@@ -1,6 +1,6 @@
 ---
 title: "Designing Interventions for Social Impact"
-subtitle: "University of Zurich · Spring semester"
+subtitle: "University of Zurich · Spring semester · Co-developed with Dr. Radu Tănase (UZH)"
 description: "This course examines how to design interventions that enable the large-scale adoption of innovations with positive societal benefits."
 image: /images/car.jpg
 ---

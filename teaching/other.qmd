@@ -14,7 +14,7 @@ Taught at the Corvinus University of Budapest:
 
 Taught at the University of Zurich:
 
-- **Social Dynamics: Understanding how new products and behaviors spread in society** (2023--2025). How social influence and network structure affect the diffusion of new products and behaviors.
-- **Machine Learning: A non-technical introduction with applications to marketing.** (2022--2025) Core machine learning algorithms and their implementation in R.
-- **Agent-based modelling for informatics, business and economics.** (2018--2021) Building and analyzing simulations of interacting agents to study markets, organizations, and collective behavior.
-- **Network analytics for informatics, business and economics.** (2018) Methods for measuring and analyzing social, economic, and information networks.
+- **Social Dynamics: Understanding how new products and behaviors spread in society** (2023--2025). Research seminar on how social influence and network structure affect the diffusion of new products and behaviors.
+- **Machine Learning: A non-technical introduction with applications to marketing** (2022--2025). Core machine learning algorithms and their implementation in R.
+- **Agent-based modelling for informatics, business and economics** (2018--2021). Building and analyzing simulations of interacting agents to study markets, organizations, and collective behavior.
+- **Network analytics for informatics, business and economics** (2018). Methods for measuring and analyzing social, economic, and information networks.
